@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal & Kontak | Zio's Galaxy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>ACADEMIC ORBIT</h1>
+        <nav class="nav-container">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="page2.html" class="nav-link active">Jadwal & Kontak</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="glass-card">
+            <h2>Jadwal Kuliah Lengkap</h2>
+            <div class="table-container">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Waktu</th>
+                            <th>Mata Kuliah</th>
+                            <th>SKS</th>
+                            <th>Ruang</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="3" class="day-cell">Senin</td>
+                            <td>08:00 - 09:20</td>
+                            <td>APBO B</td>
+                            <td>2</td>
+                            <td>D3.01</td>
+                        </tr>
+                        <tr>
+                            <td>10:00 - 12:00</td>
+                            <td>Pemrosesan Paralel B</td>
+                            <td>3</td>
+                            <td>D3.04</td>
+                        </tr>
+                        <tr>
+                            <td>12:40 - 14:00</td>
+                            <td>Internet of Things C</td>
+                            <td>2</td>
+                            <td>D2.01</td>
+                        </tr>
+                        <tr class="row-separator">
+                            <td rowspan="2" class="day-cell">Selasa</td>
+                            <td>10:00 - 12:00</td>
+                            <td>Pengolahan Citra Digital B</td>
+                            <td>3</td>
+                            <td>D2.02</td>
+                        </tr>
+                        <tr>
+                            <td>12:40 - 14:40</td>
+                            <td>Rekayasa Perangkat Lunak B</td>
+                            <td>3</td>
+                            <td>A3.02</td>
+                        </tr>
+                        <tr class="row-separator">
+                            <td rowspan="2" class="day-cell">Rabu</td>
+                            <td>08:00 - 10:00</td>
+                            <td>Pemrograman Visual C</td>
+                            <td>3</td>
+                            <td>A3.02</td>
+                        </tr>
+                        <tr>
+                            <td>12:40 - 14:40</td>
+                            <td>Sistem Berkas B</td>
+                            <td>3</td>
+                            <td>D3.03</td>
+                        </tr>
+                        <tr class="row-separator">
+                            <td>Kamis</td>
+                            <td>10:00 - 12:00</td>
+                            <td>Pemrograman Web B</td>
+                            <td>3</td>
+                            <td>D3.04</td>
+                        </tr>
+                        <tr class="row-separator">
+                            <td>Jumat</td>
+                            <td>10:00 - 11:20</td>
+                            <td>Tata Tulis Karya Ilmiah B</td>
+                            <td>2</td>
+                            <td>D2.02</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <h2>Form Kontak</h2>
+            <form class="galaxy-form">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap *</label>
+                    <input type="text" id="nama" placeholder="Siapa namamu?" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" placeholder="email@kamu.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="tgl">Tanggal Lahir *</label>
+                    <input type="date" id="tgl" required>
+                </div>
+                <div class="form-group">
+                    <label>Pesan</label>
+                    <textarea rows="3" placeholder="Apa yang ingin kamu sampaikan?"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Kirim Data</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2026 CEO HEBAT ZIO | Terhubung di Seluruh Galaksi</p>
+    </footer>
+
+</body>
+</html>
